@@ -1,5 +1,7 @@
 # Medical students' perceptions of the School Health Program (PSE), Araruama, Brazil: data and code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24836290.svg)](https://doi.org/10.5281/zenodo.24836290)
+
 Data and code supporting the manuscript **"Learning health promotion by teaching it: a qualitative study of first-semester medical students' experiences in Brazil's School Health Program"** (*Aprender promoção da saúde ensinando-a: estudo qualitativo com estudantes do primeiro período de Medicina no Programa Saúde na Escola*).
 
 > **Versão em português** logo abaixo.
@@ -81,7 +83,9 @@ Data, documentation and figures: [CC BY 4.0](https://creativecommons.org/license
 
 ## How to cite
 
-See `CITATION.cff` or the Zenodo record (DOI shown in the badge after publication).
+RAPAGNA, L. C. **Medical students' perceptions of the School Health Program (PSE), Araruama, Brazil**: de-identified coded data and analysis code. Version 1.0.0. Genève: Zenodo, 2026. DOI: https://doi.org/10.5281/zenodo.24836290.
+
+The DOI above identifies version 1.0.0; https://doi.org/10.5281/zenodo.24836289 always resolves to the latest version.
 
 ---
 
