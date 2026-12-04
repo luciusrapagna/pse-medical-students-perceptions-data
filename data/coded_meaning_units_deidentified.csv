@@ -1,0 +1,139 @@
+meaning_unit_id,participant_id,activity_topic,theme_id,subtheme_id
+MU020,P01,Mental health,T1,S1.1
+MU021,P01,Mental health,T1,S1.1
+MU022,P01,Mental health,T1,S1.2
+MU023,P01,Mental health,T3,S3.3
+MU098,P01,Mental health,T3,S3.1
+MU099,P01,Mental health,T4,S4.3
+MU100,P01,Mental health,T4,S4.2
+MU101,P01,Mental health,T3,S3.2
+MU102,P02,Oral health,T3,S3.1
+MU103,P02,Oral health,T2,S2.1
+MU104,P02,Oral health,T1,S1.2
+MU105,P02,Oral health,T4,S4.2
+MU120,P03,Mental health,T3,S3.1
+MU121,P03,Mental health,T1,S1.2
+MU024,P04,COVID-19 prevention,T3,S3.1
+MU025,P04,COVID-19 prevention,T2,S2.3
+MU026,P04,COVID-19 prevention,T1,S1.2
+MU027,P04,COVID-19 prevention,T1,S1.2
+MU036,P05,Healthy eating,T2,S2.1
+MU037,P05,Healthy eating,T3,S3.1
+MU038,P05,Healthy eating,T1,S1.2
+MU094,P06,Mental health,T3,S3.1
+MU095,P06,Mental health,T2,S2.2
+MU081,P07,Vaccination,T3,S3.1
+MU082,P07,Vaccination,T2,S2.1
+MU083,P07,Vaccination,T1,S1.2
+MU084,P07,Vaccination,T2,S2.2
+MU085,P07,Vaccination,T4,S4.3
+MU126,P08,Healthy eating,T3,S3.1
+MU127,P08,Healthy eating,T4,S4.2
+MU128,P08,Healthy eating,T2,S2.2
+MU129,P08,Healthy eating,T3,S3.3
+MU060,P09,Healthy eating,T3,S3.1
+MU061,P09,Healthy eating,T2,S2.1
+MU062,P09,Healthy eating,T4,S4.2
+MU136,P10,Vaccination,T3,S3.3
+MU137,P10,Vaccination,T3,S3.3
+MU138,P10,Vaccination,T3,S3.3
+MU063,P11,Healthy eating,T3,S3.1
+MU064,P11,Healthy eating,T2,S2.1
+MU065,P11,Healthy eating,T3,S3.3
+MU031,P12,Oral health,T1,S1.1
+MU032,P12,Oral health,T2,S2.3
+MU033,P12,Oral health,T1,S1.2
+MU034,P12,Oral health,T3,S3.1
+MU035,P12,Oral health,T4,S4.2
+MU106,P13,Vaccination,T3,S3.1
+MU107,P13,Vaccination,T2,S2.1
+MU117,P14,Vaccination,T3,S3.1
+MU118,P14,Vaccination,T2,S2.2
+MU119,P14,Vaccination,T4,S4.1
+MU086,P15,Oral health,T3,S3.1
+MU087,P15,Oral health,T2,S2.3
+MU088,P15,Oral health,T3,S3.3
+MU057,P16,Healthy eating,T3,S3.1
+MU058,P16,Healthy eating,T1,S1.1
+MU059,P16,Healthy eating,T3,S3.3
+MU114,P17,Healthy eating,T1,S1.1
+MU115,P17,Healthy eating,T2,S2.2
+MU116,P17,Healthy eating,T3,S3.3
+MU108,P18,Mental health,T3,S3.1
+MU109,P18,Mental health,T1,S1.1
+MU110,P18,Mental health,T4,S4.3
+MU130,P19,Vaccination,T1,S1.1
+MU131,P19,Vaccination,T3,S3.1
+MU132,P19,Vaccination,T2,S2.2
+MU133,P19,Vaccination,T4,S4.3
+MU017,P20,Vaccination,T3,S3.1
+MU018,P20,Vaccination,T2,S2.1
+MU019,P20,Vaccination,T4,S4.2
+MU046,P21,Mental health,T3,S3.1
+MU047,P21,Mental health,T1,S1.2
+MU048,P21,Mental health,T4,S4.1
+MU123,P22,Vaccination,T3,S3.1
+MU124,P22,Vaccination,T2,S2.1
+MU125,P22,Vaccination,T4,S4.1
+MU049,P23,Mental health,T3,S3.1
+MU050,P23,Mental health,T1,S1.1
+MU051,P23,Mental health,T3,S3.3
+MU052,P23,Mental health,T2,S2.2
+MU111,P24,Vaccination,T1,S1.2
+MU112,P24,Vaccination,T1,S1.1
+MU113,P24,Vaccination,T2,S2.1
+MU077,P25,Mental health,T3,S3.1
+MU078,P25,Mental health,T1,S1.1
+MU079,P25,Mental health,T2,S2.2
+MU080,P25,Mental health,T3,S3.3
+MU004,P26,Oral health,T3,S3.1
+MU005,P26,Oral health,T2,S2.2
+MU006,P26,Oral health,T1,S1.2
+MU007,P26,Oral health,T3,S3.3
+MU134,P27,Vaccination,T3,S3.1
+MU135,P27,Vaccination,T2,S2.2
+MU122,P28,Mental health,T4,S4.2
+MU096,P29,COVID-19 prevention,T4,S4.1
+MU097,P29,COVID-19 prevention,T1,S1.2
+MU001,P30,Culture of peace,T3,S3.1
+MU002,P30,Culture of peace,T1,S1.2
+MU003,P30,Culture of peace,T3,S3.3
+MU008,P31,Culture of peace,T1,S1.1
+MU009,P31,Culture of peace,T1,S1.1
+MU010,P31,Culture of peace,T2,S2.1
+MU011,P31,Culture of peace,T1,S1.2
+MU012,P31,Culture of peace,T4,S4.3
+MU013,P31,Culture of peace,T3,S3.2
+MU053,P32,Oral health,T2,S2.1
+MU054,P32,Oral health,T3,S3.1
+MU055,P32,Oral health,T1,S1.1
+MU056,P32,Oral health,T3,S3.3
+MU028,P33,Oral health,T3,S3.1
+MU029,P33,Oral health,T2,S2.1
+MU030,P33,Oral health,T3,S3.3
+MU074,P34,Oral health,T3,S3.1
+MU075,P34,Oral health,T2,S2.2
+MU076,P34,Oral health,T4,S4.1
+MU042,P35,Mental health,T1,S1.2
+MU043,P35,Mental health,T1,S1.1
+MU044,P35,Mental health,T2,S2.2
+MU045,P35,Mental health,T2,S2.2
+MU089,P36,Vaccination,T1,S1.1
+MU090,P36,Vaccination,T2,S2.1
+MU091,P36,Vaccination,T1,S1.2
+MU092,P36,Vaccination,T4,S4.3
+MU093,P36,Vaccination,T4,S4.2
+MU066,P37,COVID-19 prevention,T1,S1.1
+MU067,P37,COVID-19 prevention,T2,S2.1
+MU068,P37,COVID-19 prevention,T3,S3.2
+MU069,P37,COVID-19 prevention,T4,S4.1
+MU014,P38,Oral health,T3,S3.1
+MU015,P38,Oral health,T3,S3.3
+MU016,P38,Oral health,T2,S2.1
+MU039,P39,Oral health,T4,S4.1
+MU040,P39,Oral health,T2,S2.1
+MU041,P39,Oral health,T1,S1.2
+MU070,P40,Healthy eating,T3,S3.3
+MU071,P40,Healthy eating,T2,S2.1
+MU072,P40,Healthy eating,T1,S1.2
+MU073,P40,Healthy eating,T3,S3.2

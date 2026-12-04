@@ -1,0 +1,41 @@
+participant_id,activity_topic,interview_words,semester,meaning_units,T1,T2,T3,T4,n_themes
+P01,Mental health,1570,1,8,1,0,1,1,3
+P02,Oral health,502,1,4,1,1,1,1,4
+P03,Mental health,448,1,2,1,0,1,0,2
+P04,COVID-19 prevention,1024,1,4,1,1,1,0,3
+P05,Healthy eating,858,1,3,1,1,1,0,3
+P06,Mental health,542,1,2,0,1,1,0,2
+P07,Vaccination,601,1,5,1,1,1,1,4
+P08,Healthy eating,400,1,4,0,1,1,1,3
+P09,Healthy eating,747,1,3,0,1,1,1,3
+P10,Vaccination,61,1,3,0,0,1,0,1
+P11,Healthy eating,716,1,3,0,1,1,0,2
+P12,Oral health,879,1,5,1,1,1,1,4
+P13,Vaccination,499,1,2,0,1,1,0,2
+P14,Vaccination,448,1,3,0,1,1,1,3
+P15,Oral health,557,1,3,0,1,1,0,2
+P16,Healthy eating,755,1,3,1,0,1,0,2
+P17,Healthy eating,448,1,3,1,1,1,0,3
+P18,Mental health,481,1,3,1,0,1,1,3
+P19,Vaccination,381,1,4,1,1,1,1,4
+P20,Vaccination,1095,1,3,0,1,1,1,3
+P21,Mental health,795,1,3,1,0,1,1,3
+P22,Vaccination,474,1,3,0,1,1,1,3
+P23,Mental health,795,1,4,1,1,1,0,3
+P24,Vaccination,485,1,3,1,1,0,0,2
+P25,Mental health,636,1,4,1,1,1,0,3
+P26,Oral health,1420,1,4,1,1,1,0,3
+P27,Vaccination,358,1,2,0,1,1,0,2
+P28,Mental health,431,1,1,0,0,0,1,1
+P29,COVID-19 prevention,517,1,2,1,0,0,1,2
+P30,Culture of peace,1587,1,3,1,0,1,0,2
+P31,Culture of peace,1358,1,6,1,1,1,1,4
+P32,Oral health,771,1,4,1,1,1,0,3
+P33,Oral health,893,1,3,0,1,1,0,2
+P34,Oral health,641,1,3,0,1,1,1,3
+P35,Mental health,817,1,4,1,1,0,0,2
+P36,Vaccination,566,1,5,1,1,0,1,3
+P37,COVID-19 prevention,739,1,4,1,1,1,1,4
+P38,Oral health,1248,1,3,0,1,1,0,2
+P39,Oral health,834,1,3,1,1,0,1,3
+P40,Healthy eating,666,1,4,1,1,1,0,3

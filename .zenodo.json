@@ -1,0 +1,13 @@
+{
+  "title": "Medical students' perceptions of the School Health Program (PSE), Araruama, Brazil: de-identified coded data and analysis code",
+  "upload_type": "dataset",
+  "description": "<p>De-identified coded data, codebook, summary tables, analysis and figure scripts, figures (English and Portuguese) and interview guide supporting the manuscript <em>Learning health promotion by teaching it: a qualitative study of first-semester medical students' experiences in Brazil's School Health Program</em>.</p><p>Qualitative descriptive study with reflexive thematic analysis of individual interviews with 40 first-semester medical students of FAC-UNILAGOS (Araruama, Rio de Janeiro, Brazil) after School Health Program (Programa Saúde na Escola, PSE) activities in municipal elementary schools (2nd–9th grade), 2026. Output: 138 meaning units, 11 subthemes, 4 themes. Ethics: CAAE 98036126.9.0000.0369, approval report no. 8.454.900.</p><p>Audio recordings, transcripts and the identification key are not shared, in line with the informed consent form. Data, documentation and figures: CC BY 4.0; code: MIT.</p>",
+  "creators": [
+    {"name": "Rapagna, Luciano Carvalho", "affiliation": "Faculdade União Araruama de Ensino (FAC-UNILAGOS)"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["medical education", "School Health Program", "Programa Saúde na Escola", "health education", "primary health care", "qualitative research", "reflexive thematic analysis", "Brazil"],
+  "version": "1.0.0"
+}
